@@ -1,7 +1,8 @@
 # 📱 Nequi - Tu Plata, Fácil y Rápido
 
 Nequi es una aplicación móvil de servicios financieros digitales que permite a los usuarios manejar su dinero de forma fácil, segura y sin necesidad de ir a un banco tradicional. Disponible en Colombia y Panamá, Nequi es una plataforma 100% digital que busca empoderar a las personas para que tengan control total de su plata desde su celular.
-
+Demasiado gpt
+autores: Juan David Molina Higuita coAutor: Victor Taborda
 ---
 
 ## 🚀 Características Principales
